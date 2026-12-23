@@ -7988,6 +7988,19 @@
         "tslib": "^2.3.0",
       },
     },
+    "packages/pieces/community/receiptedit": {
+      "name": "@activepieces/piece-receiptedit",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+        "undici": "7.30.1",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+        "vitest": "5.0.5",
+      },
+    },
     "packages/pieces/community/recurly": {
       "name": "@activepieces/piece-recurly",
       "version": "0.1.5",
@@ -12834,6 +12847,8 @@
     "@activepieces/piece-readwise": ["@activepieces/piece-readwise@workspace:packages/pieces/community/readwise"],
 
     "@activepieces/piece-recall-ai": ["@activepieces/piece-recall-ai@workspace:packages/pieces/community/recall-ai"],
+
+    "@activepieces/piece-receiptedit": ["@activepieces/piece-receiptedit@workspace:packages/pieces/community/receiptedit"],
 
     "@activepieces/piece-recurly": ["@activepieces/piece-recurly@workspace:packages/pieces/community/recurly"],
 

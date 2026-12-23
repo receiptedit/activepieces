@@ -1158,6 +1158,9 @@
       "@activepieces/piece-readwise": [
         "packages/pieces/community/readwise/src/index.ts"
       ],
+      "@activepieces/piece-receiptedit": [
+        "packages/pieces/community/receiptedit/src/index.ts"
+      ],
       "@activepieces/piece-reddit": [
         "packages/pieces/community/reddit/src/index.ts"
       ],
